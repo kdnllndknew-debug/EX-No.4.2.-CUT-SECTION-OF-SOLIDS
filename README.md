@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:5/11//2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -15,33 +15,38 @@ To create the solid model from given drawing and section the solid model
 2.	Select the plane for sketching. 
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+<img width="385" height="807" alt="image" src="https://github.com/user-attachments/assets/f137e8d3-82ce-402a-a8b1-daeb320093a5" />
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+<img width="232" height="706" alt="image" src="https://github.com/user-attachments/assets/a1d12fb9-c3ec-4192-9b82-d34448b52d28" />
 
 5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+<img width="295" height="553" alt="image" src="https://github.com/user-attachments/assets/3d1510ed-fd6e-4ed5-b853-df04b173f15c" />
+
 
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+<img width="312" height="567" alt="image" src="https://github.com/user-attachments/assets/b742437e-53fc-42bf-8889-7762a1ef3b05" />
 
 7.Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+<img width="586" height="952" alt="image" src="https://github.com/user-attachments/assets/3fe63508-d6a9-460b-ba33-657befc65a4d" />
+
 
  8.Use revolve option to convert 2D to 3D.
  
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+<img width="385" height="807" alt="image" src="https://github.com/user-attachments/assets/91ac4ad4-7da1-4ccd-88be-c2d639c242ee" />
 
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1081" height="812" alt="image" src="https://github.com/user-attachments/assets/80ab6f64-e45e-425d-9c55-334e45293d8f" />
+
+<img width="1498" height="1050" alt="Technical Drawing with HAYAS T I Title Block" src="https://github.com/user-attachments/assets/711a99c8-6393-4beb-9b27-e98ede0d0aba" />
 
 
 ## RESULT:
