@@ -46,6 +46,10 @@ To create the solid model from given drawing and section the solid model
 ## OUTPUT:
 <img width="1081" height="812" alt="image" src="https://github.com/user-attachments/assets/80ab6f64-e45e-425d-9c55-334e45293d8f" />
 
+
+
+
+
 <img width="1498" height="1050" alt="Technical Drawing with HAYAS T I Title Block" src="https://github.com/user-attachments/assets/711a99c8-6393-4beb-9b27-e98ede0d0aba" />
 
 
